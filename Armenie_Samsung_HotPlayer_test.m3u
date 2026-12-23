@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 group-title="01 - Prioritaires a tester",H1 - alternative America
+https://ifl01eu-new.bozztv.com/am1abr/index.m3u8
+#EXTINF:-1 group-title="01 - Prioritaires a tester",Kentron - alternative HTTPS
+https://live20.bozztv.com/trn03/gin-kentron/index.m3u8
+#EXTINF:-1 group-title="01 - Prioritaires a tester",Shant - alternative publique
+http://stream.mcquack.net/37/index.m3u8
+#EXTINF:-1 group-title="01 - Prioritaires a tester",Armenia TV Satellite
+http://stream.mcquack.net/175/index.m3u8
+#EXTINF:-1 group-title="02 - General",Armenia 2
+https://amtv.tulixcdn.com/amtv3/am3abr/index.m3u8
+#EXTINF:-1 group-title="02 - General",ATV
+http://stream.mcquack.net/36/index.m3u8
+#EXTINF:-1 group-title="02 - General",5 TV
+http://live-5tvam.cdnvideo.ru/5tvam/5tvam/playlist.m3u8
+#EXTINF:-1 group-title="03 - Information",First Channel News
+https://amtvusdvr.tulix.tv/am3abr/index.m3u8
+#EXTINF:-1 group-title="03 - Information",Azatutyun TV
+http://ott-cdn.ucom.am/s3/index.m3u8
+#EXTINF:-1 group-title="04 - Diaspora",ARTN TV
+https://streamer1.connectto.com/ARTN_mobile/index.m3u8
+#EXTINF:-1 group-title="04 - Diaspora",AABC TV
+https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8
+#EXTINF:-1 group-title="04 - Diaspora",AMGA TV
+https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8
+#EXTINF:-1 group-title="04 - Diaspora",USArmenia TV
+http://livestream.usatv.com/hls/m3u8/USARMENIA_NET1080.m3u8
+#EXTINF:-1 group-title="05 - Musique",Arm Music
+http://livestream.usatv.com/hls/m3u8/ArmMusicHD.m3u8
+#EXTINF:-1 group-title="05 - Musique",Armenia Jan TV
+http://ott-cdn.ucom.am/s42/index.m3u8
+#EXTINF:-1 group-title="06 - Cinema",Hay Kino
+http://ott-cdn.ucom.am/s22/index.m3u8
+#EXTINF:-1 group-title="06 - Cinema",Armenia Premium
+http://ott-cdn.ucom.am/s83/index.m3u8
+#EXTINF:-1 group-title="06 - Cinema",Armenia Sinemaks
+http://ott-cdn.ucom.am/s46/04.m3u8
